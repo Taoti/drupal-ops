@@ -4,9 +4,6 @@
 # Docs at https://github.com/drush-ops/drush/blob/master/examples/example.drush.yml
 
 command:
-  sql:
-    options:
-      extra: "--skip-ssl"
     dump:
       options:
         # Omit cache and similar tables (including during a sql:sync).
