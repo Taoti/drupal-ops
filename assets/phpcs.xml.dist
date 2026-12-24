@@ -19,6 +19,11 @@
   <exclude-pattern>*/web/autoload.php</exclude-pattern>
   <exclude-pattern>*/themes/*/CHANGELOG.md</exclude-pattern>
 
+  <!-- Rules: Check PHP version compatibility -->
+	<!-- https://github.com/PHPCompatibility/PHPCompatibility#sniffing-your-code-for-compatibility-with-specific-php-versions -->
+	<config name="testVersion" value="8.5-"/>
+	<rule ref="PHPCompatibility"/>
+
   <rule ref="Drupal"/>
 
   <rule ref="SlevomatCodingStandard.Arrays.DisallowImplicitArrayCreation"/>
